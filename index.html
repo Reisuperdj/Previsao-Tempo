@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo/estilo.css">
+    <script type="text/javascript" src="script.js" defer></script>
+    <title>RadarWeather</title>
+</head>
+<body>
+    <main>
+        <h1>Previsão do Tempo</h1>
+        <div id="inputBusca" class="inputBusca">
+            <label for="cidade">Cidade</label>
+            <input type="text" name="cidade" id="cidade" class="cidade">
+            <button id="btnBuscar" onclick=PesquisaCidade()>Buscar</button>
+        </div>
+        <div id="divResultado" class="divResultado ocultar">
+            <h2 class="tempCidade">Tempo ***</h2>
+            <h2 class="temperatura">20 °C</h2>
+            <img src="https://openweathermap.org/img/wn/04n.png" alt="Clima" class="icons">
+            <h2 class="tempo">Nublado</h2>
+            <h2 class="umidade">Umidade: 70 %</h2>
+        </div>
+    </main>
+</body>
+</html>

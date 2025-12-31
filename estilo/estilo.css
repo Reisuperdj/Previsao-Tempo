@@ -1,0 +1,87 @@
+*{
+    margin: auto;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: linear-gradient(90deg, black, white, aqua);
+}
+
+main{
+    width: 300px;
+    min-height: 600px;
+
+    border-radius: 10px;
+    
+    justify-content: center;
+    align-items: center;
+}
+
+h1{
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+
+h2{
+    color: rgb(0, 0, 0);
+    text-align: center;
+    text-transform: capitalize;
+}
+
+input{
+    width: 230px;
+    height: 40px;
+    border: none;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.ocultar{
+    display: none !important;
+}
+
+button{
+    background-color: rgb(0, 0, 0);
+    color: white;
+    font-weight: bold;
+    box-shadow: 0px 3x 0px rgb(255, 255, 255);
+
+    width: 200px;
+    height: 30px;
+
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.inputBusca{
+    background-color:rgb(158, 158, 158);
+    width: 300px;
+    height: 200px;
+    min-width: 50px;
+    margin-top: 20px;
+
+    border: 2px solid #000000;
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+}
+
+.divResultado{
+    background-color:rgb(158, 158, 158);
+    width: 300px;
+    height: 250px;
+    min-width: 50px;
+    margin-top: 20px;
+
+    border: 2px solid #000000;
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content:right;
+    align-items:center;
+}
